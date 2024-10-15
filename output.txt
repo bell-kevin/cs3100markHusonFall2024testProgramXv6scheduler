@@ -1,0 +1,83 @@
+Kevin Bell
+Dr. Mark Huson
+CS 3100
+Operating Systems
+Homework - A test program for the Xv6 scheduler
+15 October 2024
+
+
+xv6 kernel is booting
+
+hart 2 starting
+hart 1 starting
+init: starting sh
+$ rrtest 10 3
+Child: C0h	iClodu:n t1:	 C1o
+unt: 1
+Child: 2	Count: 1
+CChhiilldd::C  20		hCCooiuunntt::  2l2
+
+d: 1	Count: 2
+CChhCihlidl:d :0 	2C	oiCuonltd:u n3:
+t :1 	3C
+ount: 3
+Child: 0	Count: 4
+Child: 1	Count: 4
+Child: 2	Count: 4
+CChCihlihlidd::  1l	d0C	oCuonut::  25	
+Cnto:u n5
+t: 5
+Child: 0	Count: 6
+Child: 1	Count: 6
+Child: 2	Count: 6
+CChCihlid:l d0:	 C1o	uCnohutn: t7:
+ i7l
+d: 2	Count: 7
+ChCihlidl:d C0h	iC:o u1nltd	::  28	CounCt: oun
+8t
+: 8
+CChhiilldd::  10		CCoouunntt:: 9
+ 9C
+hild: 2	Count: 9
+CCChhhiiilldd::  l21d	:C	oC uonutn0t	:C : 1o1u00n
+
+t: 10
+$ 
+
+
+Output after changing Makefile to 1 CPU:
+
+
+$ rrtest 10 3
+Child: 1	Count: 1
+Child: 2	Count: 1
+Child: 0	Count: 1
+Child: 0	Count: 2
+Child: 1	Count: 2
+Child: 2	Count: 2
+Child: 0	Count: 3
+Child: 1	Count: 3
+Child: 2	Count: 3
+Child: 0	Count: 4
+Child: 1	Count: 4
+Child: 2	Count: 4
+Child: 0	Count: 5
+Child: 1	Count: 5
+Child: 2	Count: 5
+Child: 0	Count: 6
+Child: 1	Count: 6
+Child: 2	Count: 6
+Child: 0	Count: 7
+Child: 1	Count: 7
+Child: 2	Count: 7
+Child: 0	Count: 8
+Child: 1	Count: 8
+Child: 2	Count: 8
+Child: 0	Count: 9
+Child: 1	Count: 9
+Child: 2	Count: 9
+Child: 0	Count: 10
+Child: 1	Count: 10
+Child: 2	Count: 10
+$ 
+
